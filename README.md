@@ -143,7 +143,7 @@ A Docker-native secret management platform for secure runtime secret injection.
 ## 🤝 How to Reach Me
 
 <p align="center">
-  <a href="https://linkedin.com/in/mdumair250801">
+  <a href="https://linkedin.com/in/mdumair-devops/">
     <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
   </a>
   <a href="mailto:md.umair7335@gmail.com">
