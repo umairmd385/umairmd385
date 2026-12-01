@@ -93,19 +93,16 @@ flowchart LR
 ## GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=umairmd385&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umairmd385&layout=compact&theme=tokyonight&hide_border=true" alt="Public repository language statistics" />
+  <img width="49%" src="assets/github-stats.svg" alt="GitHub statistics" />
+  <img width="49%" src="assets/top-languages.svg" alt="Public repository languages" />
 </p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=umairmd385&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity" />
-</p>
-
-<!-- After the snake workflow succeeds, uncomment this block:
+<p align="center"><img width="100%" src="assets/contribution-graph.svg" alt="Weekly contribution activity" /></p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/umairmd385/umairmd385/output/github-contribution-grid-snake-dark.svg" />
-  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/umairmd385/umairmd385/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
+  <img width="100%" src="assets/snake-light.svg" alt="Animated contribution grid" />
 </picture>
--->
+
+*Statistics refresh daily through GitHub Actions. Language percentages reflect public non-fork repository language bytes, not proficiency.*
 
 ## Let's build something reliable
 
